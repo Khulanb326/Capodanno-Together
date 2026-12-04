@@ -4,6 +4,10 @@ New Year's Eve event website for international students in Milan.
 
 ## Sources
 - City of Milan: comune.milano.it
+- ## Image credits
+- beanie.jpg: Photo by [Rainier Watch] on [Unsplash], (https://unsplash.com/photos/a-knit-hat-on-a-table-lJ3ODl-WuDs)]
+- scarf.jpg: Photo by [photographer name] on [Unsplash], (https://unsplash.com/photos/white-textile-on-wooden-plank-nLNimOqmbpg)]
+- gloves.jpg: Photo by [photographer name] on [Unsplash], (https://unsplash.com/photos/cozy-knitted-mittens-and-mugs-on-snow-x5yedveMCbw)
 
 ## AI use
 1.CSS (style.css)-Explained Flexbox and CSS variables, and helped me fix a mistake with duplicated property names. 
