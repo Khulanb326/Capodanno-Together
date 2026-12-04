@@ -1,7 +1,12 @@
+:root {
+  --bg: #0b1d3a;
+  --accent: #f5c542;
+}
+
 body {
   font-family: Arial, sans-serif;
   margin: 0;
-  background-color: #0b1d3a;
+  background-color: var(--bg);
   color: #ffffff;
 }
 
@@ -19,8 +24,12 @@ nav ul {
 }
 
 nav a {
-  color: #f5c542;
+  color: var(--accent);
   text-decoration: none;
+}
+
+section a {
+  color: var(--accent);
 }
 
 section {
@@ -33,6 +42,7 @@ footer {
   text-align: center;
   padding: 20px;
 }
+
 @media (max-width: 600px) {
   nav ul {
     flex-direction: column;

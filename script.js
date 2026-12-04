@@ -15,3 +15,7 @@ function updateCountdown() {
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
+const dayOfMonth = new Date().getDate();
+const hue = 200 + dayOfMonth * 5;
+
+document.documentElement.style.setProperty("--bg", "hsl(" + hue + ", 60%, 15%)");
