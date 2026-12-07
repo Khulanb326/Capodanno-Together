@@ -10,6 +10,7 @@ New Year's Eve event website for international students in Milan.
 - scarf.jpg: Photo by [Victoria Berman] on [Unsplash], (https://unsplash.com/photos/white-textile-on-wooden-plank-nLNimOqmbpg)]
 - gloves.jpg: Photo by [Ahmadreza Rezaie] on [Unsplash], (https://unsplash.com/photos/cozy-knitted-mittens-and-mugs-on-snow-x5yedveMCbw)
 - tram.jpg: Photo by [Mikita Yo] on [Unsplash], (https://unsplash.com/photos/people-walking-on-sidewalk-near-brown-concrete-building-during-daytime-zIG7e6bhZaA)
+- firework.jpg: Photo by [Michael Fousert] on [Unsplash], (https://unsplash.com/photos/people-watching-fireworks-at-nighttime-1XgbEO7siqg)
 
 ## AI use
 1.CSS (style.css)-Explained Flexbox and CSS variables, and helped me fix a mistake with duplicated property names. 
