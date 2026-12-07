@@ -31,7 +31,7 @@ header {
 }
 
 .hero {
-  min-height: 100vh;
+  min-height: 90vh;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -149,11 +149,78 @@ html {
 .banner-event {
   background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/duomo.jpg");
 }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: rgba(11, 29, 58, 0.95);
+}
+
+.topbar ul {
+  margin: 0;
+}
+
+.logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background-color: var(--accent);
+  color: #0b1d3a;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.cta:hover {
+  background-color: #ffffff;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 200px;
+  padding: 20px;
+  text-align: center;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  text-decoration: none;
+}
 @media (max-width: 600px) {
   nav ul {
     flex-direction: column;
     align-items: center;
     gap: 10px;
+    .topbar {
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topbar ul {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
   }
 
   header {
