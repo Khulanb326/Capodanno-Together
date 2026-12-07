@@ -143,7 +143,12 @@ html {
 .banner-tips {
   background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/firework.jpg");
 }
-
+.banner-shop {
+  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/shop.jpg");
+}
+.banner-event {
+  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/duomo.jpg");
+}
 @media (max-width: 600px) {
   nav ul {
     flex-direction: column;
