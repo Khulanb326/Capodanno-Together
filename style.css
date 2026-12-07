@@ -27,7 +27,16 @@ h2 {
 
 header {
   text-align: center;
-  padding: 80px 20px;
+  padding: 30px 20px;
+}
+
+.hero {
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/duomo.jpg");
   background-size: cover;
   background-position: center;
@@ -118,6 +127,9 @@ button {
 
 button:hover {
   background-color: #ffffff;
+}
+html {
+  scroll-behavior: smooth;
 }
 
 @media (max-width: 600px) {
