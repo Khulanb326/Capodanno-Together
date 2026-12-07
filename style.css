@@ -131,6 +131,15 @@ button:hover {
 html {
   scroll-behavior: smooth;
 }
+.banner {
+  padding: 60px 20px;
+  background-size: cover;
+  background-position: center;
+}
+
+.banner-transport {
+  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/tram.jpg");
+}
 
 @media (max-width: 600px) {
   nav ul {
