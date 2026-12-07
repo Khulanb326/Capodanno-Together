@@ -1,13 +1,24 @@
+/* 1. GENERAL SETTINGS */
+
 :root {
-  --bg: #0b1d3a;
-  --accent: #f5c542;
+  --navy: #111b35;
+  --gold: #e8c45b;
+  --peach: #e8c4ad;
+  --cream: #f7f5ef;
+  --white: #ffffff;
+  --grey: #777777;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
   font-family: "Lato", Arial, sans-serif;
-  margin: 0;
-  background-color: var(--bg);
-  color: #ffffff;
+  background: var(--cream);
+  color: var(--navy);
   line-height: 1.6;
 }
 
@@ -15,94 +26,311 @@ h1, h2, h3 {
   font-family: "Playfair Display", Georgia, serif;
 }
 
-h1 {
-  font-size: 3.2rem;
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
-h2 {
-  color: var(--accent);
-  border-bottom: 2px solid var(--accent);
-  padding-bottom: 8px;
+
+/* 2. NAVIGATION */
+
+.topbar {
+  background: var(--navy);
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
-header {
-  text-align: center;
-  padding: 30px 20px;
+.logo {
+  color: var(--gold);
+  font-size: 23px;
+  font-weight: bold;
 }
+
+.topbar ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+}
+
+.topbar ul a {
+  color: var(--white);
+}
+
+.topbar ul a:hover {
+  color: var(--gold);
+}
+
+
+/* 3. HOMEPAGE HERO */
 
 .hero {
-  min-height: 90vh;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/duomo.jpg");
+  background-image:
+    linear-gradient(rgba(11, 24, 49, 0.65), rgba(11, 24, 49, 0.65)),
+    url("images/duomo.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: var(--peach);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: var(--peach);
+}
+
+.hero-description {
+  max-width: 550px;
+  margin: 0 auto 25px;
+}
+
+.countdown-box {
+  background: rgba(28, 43, 73, 0.9);
+  border: 1px solid var(--peach);
+  border-radius: 12px;
+  padding: 18px 25px;
+  max-width: 450px;
+  margin: 25px auto;
+}
+
+.countdown-title {
+  color: var(--peach);
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.countdown {
+  color: var(--white);
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.daily-fact {
+  color: var(--peach);
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+
+/* 4. BUTTONS */
+
+.cta {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 12px 25px;
+  border-radius: 25px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+button {
+  background: var(--gold);
+  color: var(--navy);
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cta:hover,
+button:hover {
+  background: var(--white);
+}
+
+
+/* 5. HOMEPAGE: PLAN YOUR NIGHT */
+
+.section {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-heading p {
+  color: var(--grey);
+}
+
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.plan-card {
+  min-height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  transition: transform 0.2s;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+}
+
+.transport {
+  background-image:
+    linear-gradient(rgba(17, 27, 53, 0.5), rgba(17, 27, 53, 0.8)),
+    url("images/tram.jpg");
+}
+
+.tips {
+  background-image:
+    linear-gradient(rgba(17, 27, 53, 0.5), rgba(17, 27, 53, 0.8)),
+    url("images/firework.jpg");
+}
+
+.shop {
+  background-image:
+    linear-gradient(rgba(17, 27, 53, 0.5), rgba(17, 27, 53, 0.8)),
+    url("images/shop.jpg");
+}
+
+.plan-content {
+  padding: 25px;
+}
+
+.plan-content h3 {
+  font-size: 26px;
+  margin: 100px 0 10px;
+}
+
+.plan-content p {
+  font-size: 14px;
+}
+
+.card-arrow {
+  display: block;
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+
+/* 6. OTHER PAGES: BANNERS */
+
+.banner {
+  padding: 75px 20px;
+  text-align: center;
+  color: var(--white);
   background-size: cover;
   background-position: center;
 }
 
-#countdown {
-  font-size: 2.2rem;
-  font-weight: bold;
-  color: var(--accent);
-  margin: 20px 0;
+.banner h1 {
+  font-size: 45px;
 }
 
-#daily-fact {
-  font-style: italic;
+.banner-event {
+  background-image:
+    linear-gradient(rgba(11, 29, 58, 0.65), rgba(11, 29, 58, 0.65)),
+    url("images/duomo.jpg");
 }
 
-nav ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  justify-content: center;
-  gap: 20px;
+.banner-transport {
+  background-image:
+    linear-gradient(rgba(11, 29, 58, 0.65), rgba(11, 29, 58, 0.65)),
+    url("images/tram.jpg");
 }
 
-nav a,
-section a {
-  color: var(--accent);
-  text-decoration: none;
+.banner-tips {
+  background-image:
+    linear-gradient(rgba(11, 29, 58, 0.65), rgba(11, 29, 58, 0.65)),
+    url("images/firework.jpg");
 }
 
-nav a:hover,
-section a:hover {
-  color: #ffffff;
+.banner-shop {
+  background-image:
+    linear-gradient(rgba(11, 29, 58, 0.65), rgba(11, 29, 58, 0.65)),
+    url("images/shop.jpg");
+}
+
+
+/* 7. OTHER PAGES: CONTENT */
+
+.page-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 50px 8%;
+}
+
+.page-content h2 {
+  font-size: 28px;
+  margin: 30px 0 10px;
+}
+
+.page-content h2:first-child {
+  margin-top: 0;
+}
+
+.page-content p {
+  margin-bottom: 15px;
+}
+
+.page-content ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.page-content li {
+  margin-bottom: 8px;
+}
+
+.page-content a {
+  color: #a77c63;
   text-decoration: underline;
 }
 
-section {
-  max-width: 900px;
-  margin: 25px auto;
-  padding: 25px;
-  background-color: rgba(255, 255, 255, 0.06);
-  border-radius: 12px;
-}
 
-footer {
-  text-align: center;
-  padding: 20px;
-}
+/* 8. SHOP */
 
 .products {
   display: flex;
-  gap: 20px;
   flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 30px;
 }
 
 .product {
-  flex: 1 1 180px;
-  background-color: rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
+  flex: 1 1 200px;
+  background: var(--navy);
+  color: var(--white);
   padding: 20px;
   text-align: center;
-  transition: transform 0.2s;
-}
-
-.product:hover {
-  transform: translateY(-5px);
+  border-radius: 12px;
 }
 
 .product img {
@@ -112,126 +340,105 @@ footer {
   border-radius: 8px;
 }
 
+.product h3 {
+  color: var(--gold);
+  margin: 15px 0;
+}
+
+.product p {
+  margin: 10px 0;
+}
+
 .price {
-  color: var(--accent);
+  color: var(--gold);
   font-weight: bold;
+  font-size: 20px;
 }
 
-button {
-  background-color: var(--accent);
-  border: none;
-  border-radius: 5px;
-  padding: 10px 20px;
-  cursor: pointer;
-}
 
-button:hover {
-  background-color: #ffffff;
-}
-html {
-  scroll-behavior: smooth;
-}
-.banner {
-  padding: 60px 20px;
-  background-size: cover;
-  background-position: center;
-}
+/* 9. FOOTER */
 
-.banner-transport {
-  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/tram.jpg");
-}
-.banner-tips {
-  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/firework.jpg");
-}
-.banner-shop {
-  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/shop.jpg");
-}
-.banner-event {
-  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/duomo.jpg");
-}
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 30px;
-  background-color: rgba(11, 29, 58, 0.95);
-}
-
-.topbar ul {
-  margin: 0;
-}
-
-.logo {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 1.4rem;
-  font-weight: bold;
-}
-
-.cta {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 12px 28px;
-  background-color: var(--accent);
-  color: #0b1d3a;
-  font-weight: bold;
-  border-radius: 30px;
-  text-decoration: none;
-}
-
-.cta:hover {
-  background-color: #ffffff;
-}
-
-.cards {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.card {
-  flex: 1 1 200px;
-  padding: 20px;
+footer {
+  background: var(--navy);
+  color: var(--white);
   text-align: center;
-  color: #ffffff;
-  background-color: rgba(255, 255, 255, 0.1);
+  padding: 35px 20px;
+}
+
+.footer-logo {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+footer p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* DAILY FACT CARD */
+
+.fact-strip {
+  max-width: 700px;
+  margin: 30px auto 0;
+  padding: 20px 25px;
+  background: var(--white);
+  color: var(--navy);
+  font-style: italic;
+  border-left: 5px solid var(--gold);
   border-radius: 10px;
-  transition: transform 0.2s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    .fact-strip {
+    margin: 20px;
+  }
+  .fact-strip h3 {
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #a77c63;
+  margin-bottom: 8px;
 }
 
-.card:hover {
-  transform: translateY(-5px);
-  text-decoration: none;
+.fact-strip p {
+  font-size: 18px;
 }
-@media (max-width: 600px) {
-  nav ul {
+}
+/* 10. MOBILE DESIGN */
+
+@media (max-width: 700px) {
+
+  .topbar {
     flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    .topbar {
-  flex-direction: column;
-  gap: 10px;
-}
-
-.topbar ul {
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-}
   }
 
-  header {
-    padding: 30px 10px;
+  .topbar ul {
+    justify-content: center;
+    gap: 15px;
   }
 
-  h1 {
-    font-size: 1.8rem;
+  .hero {
+    padding: 70px 20px;
   }
 
-  #countdown {
-    font-size: 1.4rem;
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .plan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plan-content h3 {
+    margin-top: 40px;
+  }
+
+  .section {
+    padding: 55px 7%;
+  }
+
+  .banner h1 {
+    font-size: 35px;
   }
 }

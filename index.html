@@ -4,55 +4,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Capodanno Together</title>
-  <link href="https://fonts.googleapis.com/css2?family=Lato&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <title>Capodanno Together | Celebrate in Milan</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
+  <!-- NAVIGATION -->
   <nav class="topbar">
-    <a class="logo" href="index.html">Capodanno Together</a>
+    <a class="logo" href="index.html">Capodanno Together<span>.</span></a>
     <ul>
-      <li><a href="event.html">Event</a></li>
+      <li><a href="event.html">The Event</a></li>
       <li><a href="getting-there.html">Getting There</a></li>
       <li><a href="tips.html">Tips</a></li>
       <li><a href="shop.html">Shop</a></li>
     </ul>
   </nav>
 
-  <header class="hero">
-    <h1>Capodanno Together</h1>
-    <p>New Year's Eve in Milan for International Students</p>
-    <p id="countdown">Loading...</p>
-    <p id="daily-fact"></p>
-    <a class="cta" href="event.html">Join the celebration</a>
+  <!-- HERO -->
+    <header class="hero">
+    <div class="hero-content">
+      <h1>Capodanno Together</h1>
+      <p class="hero-description">New Year's Eve in Milan for international students</p>
+
+      <div class="countdown-box">
+        <div id="countdown" class="countdown">Loading...</div>
+      </div>
+
+      <a class="cta" href="event.html">Discover the event ↗</a>
+    </div>
   </header>
 
+  <!-- PLAN YOUR NIGHT -->
   <main>
-    <section>
-      <h2>Plan your night</h2>
-      <div class="cards">
-        <a class="card" href="getting-there.html">
-          <h3>Getting There</h3>
-          <p>Metro, tram and meeting point</p>
+    <main>
+  <div class="fact-strip">
+  <h3>Capodanno Fact of the Day</h3>
+  <p id="daily-fact"></p>
+</div>
+
+  <section class="planning section">
+    <section class="planning section">
+      <div class="section-heading">
+        <h2>Plan your night.</h2>
+        <p>A little preparation makes the celebration even better.</p>
+      </div>
+
+      <div class="plan-grid">
+        <a href="getting-there.html" class="plan-card transport">
+          <div class="plan-content">
+            <h3>Getting There</h3>
+            <p>Metro, tram and meeting point.</p>
+            <span class="card-arrow">↗</span>
+          </div>
         </a>
-        <a class="card" href="tips.html">
-          <h3>Tips</h3>
-          <p>What to wear and stay safe</p>
+
+        <a href="tips.html" class="plan-card tips">
+          <div class="plan-content">
+            <h3>Tips</h3>
+            <p>What to wear and how to stay safe.</p>
+            <span class="card-arrow">↗</span>
+          </div>
         </a>
-        <a class="card" href="shop.html">
-          <h3>Shop</h3>
-          <p>Our matching beanie, scarf and gloves</p>
+
+        <a href="shop.html" class="plan-card shop">
+          <div class="plan-content">
+            <h3>Shop</h3>
+            <p>Stay warm and recognise each other.</p>
+            <span class="card-arrow">↗</span>
+          </div>
         </a>
       </div>
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer>
-    <p>Student project, Web Communication, University of Milan</p>
+    <a class="footer-logo" href="index.html">Capodanno Together.</a>
+    <p>Student project · University of Milan</p>
   </footer>
 
   <script src="script.js"></script>
-</body>
 
+</body>
 </html>
