@@ -140,6 +140,9 @@ html {
 .banner-transport {
   background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/tram.jpg");
 }
+.banner-tips {
+  background-image: linear-gradient(rgba(11, 29, 58, 0.7), rgba(11, 29, 58, 0.7)), url("images/firework.jpg");
+}
 
 @media (max-width: 600px) {
   nav ul {
