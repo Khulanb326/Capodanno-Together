@@ -84,20 +84,10 @@ a {
   margin: auto;
 }
 
-.eyebrow {
-  color: var(--peach);
-  font-size: 13px;
-  letter-spacing: 2px;
-}
-
 .hero h1 {
   font-size: 58px;
   line-height: 1.2;
   margin: 20px 0;
-}
-
-.hero h1 span {
-  color: var(--peach);
 }
 
 .hero-description {
@@ -114,24 +104,10 @@ a {
   margin: 25px auto;
 }
 
-.countdown-title {
-  color: var(--peach);
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-}
-
 .countdown {
   color: var(--white);
   font-size: 21px;
   font-weight: bold;
-}
-
-.daily-fact {
-  color: var(--peach);
-  font-size: 14px;
-  font-style: italic;
-  margin-top: 20px;
 }
 
 
@@ -163,12 +139,36 @@ button:hover {
 }
 
 
-/* 5. HOMEPAGE: PLAN YOUR NIGHT */
+/* 5. HOMEPAGE: FACT AND PLAN YOUR NIGHT */
+
+.fact-strip {
+  max-width: 700px;
+  margin: 30px auto 0;
+  padding: 20px 25px;
+  background: var(--white);
+  color: var(--navy);
+  border-left: 5px solid var(--gold);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.fact-strip h3 {
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #a77c63;
+  margin-bottom: 8px;
+}
+
+.fact-strip p {
+  font-size: 18px;
+  font-style: italic;
+}
 
 .section {
   padding: 30px 8% 60px;
 }
-
 
 .section-heading {
   margin-bottom: 35px;
@@ -326,7 +326,6 @@ button:hover {
 }
 
 .product {
-  flex: 1 1 200px;
   background: var(--navy);
   color: var(--white);
   padding: 20px;
@@ -377,44 +376,13 @@ footer p {
   font-size: 14px;
 }
 
-/* DAILY FACT CARD */
 
-.fact-strip {
-  max-width: 700px;
-  margin: 30px auto 0;
-  padding: 20px 25px;
-  background: var(--white);
-  color: var(--navy);
-  font-style: italic;
-  border-left: 5px solid var(--gold);
-  border-radius: 10px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    .fact-strip {
-    margin: 20px;
-  }
-  .fact-strip h3 {
-  font-family: "Lato", Arial, sans-serif;
-  font-size: 12px;
-  font-style: normal;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: #a77c63;
-  margin-bottom: 8px;
-}
-
-.fact-strip p {
-  font-size: 18px;
-}
-}
 /* 10. MOBILE DESIGN */
 
 @media (max-width: 700px) {
 
   .topbar {
     flex-direction: column;
-      .products {
-    grid-template-columns: 1fr;
-  }
   }
 
   .topbar ul {
@@ -430,7 +398,12 @@ footer p {
     font-size: 40px;
   }
 
-  .plan-grid {
+  .fact-strip {
+    margin: 20px;
+  }
+
+  .plan-grid,
+  .products {
     grid-template-columns: 1fr;
   }
 
@@ -439,7 +412,7 @@ footer p {
   }
 
   .section {
-    padding: 55px 7%;
+    padding: 30px 7% 50px;
   }
 
   .banner h1 {
