@@ -76,23 +76,45 @@ a {
   background-position: center;
   color: var(--white);
   text-align: center;
-  padding: 100px 20px;
+  padding: 120px 20px;
 }
 
 .hero-content {
-  max-width: 700px;
+  max-width: 1000px;
   margin: auto;
 }
 
 .hero h1 {
-  font-size: 58px;
-  line-height: 1.2;
-  margin: 20px 0;
+  font-size: 84px;
+  line-height: 1.1;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 20px;
+  text-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero h1 span {
+  font-style: normal;
+  background: linear-gradient(90deg, var(--gold), #fff3c4, var(--gold));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 12px rgba(232, 196, 91, 0.6));
+}
+
+.hero h1::before,
+.hero h1::after {
+  content: "✦";
+  display: block;
+  font-size: 22px;
+  letter-spacing: 0;
+  color: var(--gold);
 }
 
 .hero-description {
   max-width: 550px;
-  margin: 0 auto 25px;
+  margin: 0 auto 35px;
+  font-size: 18px;
 }
 
 .countdown-box {
@@ -175,8 +197,10 @@ button:hover {
 }
 
 .section-heading h2 {
-  font-size: 34px;
+  font-size: 40px;
   margin-bottom: 10px;
+  padding-left: 15px;
+  border-left: 5px solid var(--gold);
 }
 
 .section-heading p {
@@ -244,7 +268,7 @@ button:hover {
 /* 6. OTHER PAGES: BANNERS */
 
 .banner {
-  padding: 75px 20px;
+  padding: 100px 20px;
   text-align: center;
   color: var(--white);
   background-size: cover;
@@ -252,8 +276,21 @@ button:hover {
 }
 
 .banner h1 {
-  font-size: 45px;
+  font-size: 52px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
 }
+
+.banner h1::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 18px auto 0;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
 
 .banner-event {
   background-image:
@@ -290,7 +327,9 @@ button:hover {
 
 .page-content h2 {
   font-size: 28px;
-  margin: 30px 0 10px;
+  margin: 35px 0 12px;
+  padding-left: 15px;
+  border-left: 5px solid var(--gold);
 }
 
 .page-content h2:first-child {
@@ -395,8 +434,22 @@ footer p {
   }
 
   .hero h1 {
-    font-size: 40px;
-  }
+  font-size: 64px;
+  line-height: 1.15;
+  letter-spacing: 1px;
+  margin: 20px 0;
+  text-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero h1::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin: 20px auto 0;
+  background: var(--gold);
+  border-radius: 2px;
+}
 
   .fact-strip {
     margin: 20px;
@@ -415,7 +468,11 @@ footer p {
     padding: 30px 7% 50px;
   }
 
-  .banner h1 {
-    font-size: 35px;
+  
+    .banner {
+    padding: 60px 20px;
   }
-}
+
+  .banner h1 {
+    font-size: 36px;
+  }
