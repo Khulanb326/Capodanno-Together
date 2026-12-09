@@ -21,7 +21,7 @@ body {
   color: var(--navy);
   line-height: 1.6;
 }
-
+  
 h1, h2, h3 {
   font-family: "Playfair Display", Georgia, serif;
 }
@@ -268,25 +268,37 @@ button:hover {
 /* 6. OTHER PAGES: BANNERS */
 
 .banner {
-  padding: 100px 20px;
-  text-align: center;
+  padding: 90px 8%;
+  text-align: left;
   color: var(--white);
   background-size: cover;
   background-position: center;
 }
 
 .banner h1 {
-  font-size: 52px;
-  letter-spacing: 1px;
+  font-size: 56px;
+  line-height: 1.1;
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+.banner h1::before {
+  content: "Capodanno Together";
+  display: block;
+  margin-bottom: 12px;
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--gold);
 }
 
 .banner h1::after {
   content: "";
   display: block;
-  width: 70px;
+  width: 60px;
   height: 4px;
-  margin: 18px auto 0;
+  margin-top: 20px;
   background: var(--gold);
   border-radius: 2px;
 }
@@ -434,22 +446,9 @@ footer p {
   }
 
   .hero h1 {
-  font-size: 64px;
-  line-height: 1.15;
-  letter-spacing: 1px;
-  margin: 20px 0;
-  text-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
-}
-
-.hero h1::after {
-  content: "";
-  display: block;
-  width: 80px;
-  height: 4px;
-  margin: 20px auto 0;
-  background: var(--gold);
-  border-radius: 2px;
-}
+    font-size: 44px;
+    letter-spacing: 1px;
+  }
 
   .fact-strip {
     margin: 20px;
@@ -468,11 +467,11 @@ footer p {
     padding: 30px 7% 50px;
   }
 
-  
-    .banner {
-    padding: 60px 20px;
+  .banner {
+    padding: 60px 7%;
   }
 
   .banner h1 {
     font-size: 36px;
   }
+}

@@ -1,10 +1,18 @@
 // 1. COUNTDOWN
 
-const newYear = new Date("2027-01-01T00:00:00");
+// 1. COUNTDOWN
+
+const newYear = new Date("2027-01-01T00:00:00+01:00");
 
 function countdown() {
   const now = new Date();
   const secondsLeft = Math.floor((newYear - now) / 1000);
+
+  if (secondsLeft <= 0) {
+    document.getElementById("countdown").textContent =
+      "Happy New Year 2027!";
+    return;
+  }
 
   const days = Math.floor(secondsLeft / 86400);
   const hours = Math.floor((secondsLeft % 86400) / 3600);
@@ -12,12 +20,12 @@ function countdown() {
   const seconds = secondsLeft % 60;
 
   document.getElementById("countdown").textContent =
-    days + " days " + hours + " hours " + minutes + " minutes " + seconds + " seconds";
+    days + " days " + hours + " hours " +
+    minutes + " minutes " + seconds + " seconds";
 }
 
 countdown();
 setInterval(countdown, 1000);
-
 
 // 2. DAILY FACT (fact number = day of the month)
 
