@@ -1,4 +1,4 @@
-// 1. COUNTDOWN
+
 
 // 1. COUNTDOWN
 
@@ -36,13 +36,13 @@ const facts = [
   "Tombola is an Italian version of bingo, played with family at Christmas.",
   "Presepi, or nativity scenes, appear in churches, shops and homes.",
   "Torrone, a sweet nougat, is a popular Italian Christmas treat.",
-  "Today is Sant'Ambrogio, Milan's patron saint, and La Scala opens its season.",
-  "Today is a national holiday, and many Italians put up their Christmas tree.",
+  "On 7 December Milan celebrates Sant'Ambrogio, its patron saint, and La Scala opens its season.",
+  "8 December is a public holiday in Italy, and many families put up their Christmas tree around then.",
   "In the Galleria Vittorio Emanuele II, people spin on the bull mosaic for luck.",
   "Milan's Oh Bej! Oh Bej! Christmas market starts around Sant'Ambrogio.",
   "Auguri! means best wishes in Italian.",
   "Mezzanotte means midnight in Italian.",
-  "Today is Santa Lucia, who brings gifts to children in parts of northern Italy.",
+  "On 13 December, Santa Lucia brings gifts to children in parts of northern Italy.",
   "Many Italian cities hold concerts in their main squares on New Year's Eve.",
   "Buoni propositi is the Italian expression for New Year's resolutions.",
   "At midnight, many Italians toast with spumante, Italian sparkling wine.",

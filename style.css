@@ -179,7 +179,7 @@ button:hover {
   font-size: 12px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: #a77c63;
+  color: #8a5f45;
   margin-bottom: 8px;
 }
 
@@ -362,7 +362,7 @@ button:hover {
 }
 
 .page-content a {
-  color: #a77c63;
+  color: #8a5f45;
   text-decoration: underline;
 }
 
@@ -426,12 +426,11 @@ footer p {
   margin-top: 8px;
   font-size: 14px;
 }
-
-
-/* 10. MOBILE DESIGN */
 .social a {
   color: var(--gold);
 }
+
+/* 10. MOBILE DESIGN */
 @media (max-width: 700px) {
 
   .topbar {
