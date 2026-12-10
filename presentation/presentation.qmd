@@ -11,7 +11,6 @@ format:
 
 ## The Idea {.smaller}
 
-
 - **What is it?**\
 Capodanno Together is a website for international students, showing how and where to celebrate New Year's Eve in Milan, with Italian traditions and useful tips.
 
@@ -23,3 +22,38 @@ International students living in Milan, especially those who are new to Italy an
 - **HTML:** the pages, text, images and links
 - **CSS:** colours, fonts, layouts and the phone view
 - **JavaScript:** the countdown, the daily fact and the daily colour
+
+## How I built it {.smaller}
+
+- Built the first HTML page, then divided the website into five pages
+- Created one shared CSS file for the layout, colours, fonts and mobile view
+- Added photos and created a mock-up online shop
+- Tested the website and published it using GitHub Pages
+- Committed my work to GitHub regularly
+
+## JavaScript features {.smaller}
+
+- A countdown to 2027 that updates every second
+- 31 Italian New Year's facts, with a different fact each day
+- Seven colours that change the website's gold accent colour daily
+
+## Long-term plans {.smaller}
+
+- Create Instagram and TikTok accounts to share updates and information
+- Create a WhatsApp group where international students can connect and arrange to meet
+
+## Lessons learnt {.smaller}
+
+- My first design looked crowded, so I changed the layout, spacing and colours to make the sections clearer
+- Some elements did not look right on smaller screens, so I adjusted the font sizes and layout
+- I learned how to organise a website into five pages and connect them with navigation links
+- I learned how to use GitHub to save my progress, track changes and publish my website
+
+## AI use {.smaller}
+
+- **Tool:** Claude (AI assistant).
+- **HTML and CSS:** Helped me understand Flexbox, CSS variables and responsive design.
+- **JavaScript:** Helped me develop the countdown, daily fact and daily colour-changing features.
+- **Content:** Suggested 31 ideas for daily Italian New Year's facts. I checked them and rewrote.
+- **Problem-solving:** Helped me identify and fix mistakes in my HTML, CSS and JavaScript.
+- **My contribution:** I made the final design decisions, chose the photos, edited the content and tested the website.
