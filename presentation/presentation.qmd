@@ -1,7 +1,7 @@
 ---
 title: "Capodanno Together"
 subtitle: "New Year's Eve in Milan for International Students"
-author: "Khulan Battulga -(Khulanb326)"
+author: "Khulan Battulga (Khulanb326)"
 format:
   revealjs:
     theme: night
@@ -9,17 +9,17 @@ format:
     embed-resources: true
 ---
 
-## The idea
+## The Idea {.smaller}
 
 
 - **What is it?**\
-[Capodanno Together is a website for international students, showing how and where to celebrate New Year's Eve in Milan, with Italian traditions and useful tips.]
+Capodanno Together is a website for international students, showing how and where to celebrate New Year's Eve in Milan, with Italian traditions and useful tips.
 
 - **Who is it for?**\
-[International students living in Milan, especially those who are new to Italy and want to learn about local New Year's Eve traditions and celebrations.]
+International students living in Milan, especially those who are new to Italy and want to learn about local New Year's Eve traditions and celebrations.
 
-## Technology
+## Technology {.smaller}
 
-- HTML: I used HTML to create the structure of the website, including the pages, text, images and links.
-- CSS: I used CSS to design the website, choosing the colours, fonts, layouts and styles.
-- JavaScript: I used JavaScript to add interactive features, such as the countdown to 2027, the daily Italian New Year's fact and the daily colour change.
+- **HTML:** the pages, text, images and links
+- **CSS:** colours, fonts, layouts and the phone view
+- **JavaScript:** the countdown, the daily fact and the daily colour
