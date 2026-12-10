@@ -25,17 +25,17 @@ International students living in Milan, especially those who are new to Italy an
 
 ## How I built it {.smaller}
 
-- Built the first HTML page, then divided the website into five pages
-- Created one shared CSS file for the layout, colours, fonts and mobile view
-- Added photos and created a mock-up online shop
-- Tested the website and published it using GitHub Pages
-- Committed my work to GitHub regularly
+- Built the first HTML page, then divided the website into five pages.
+- Created one shared CSS file for the layout, colours, fonts and mobile view.
+- Added photos and created a mock-up online shop.
+- Tested the website and published it using GitHub Pages.
+- Committed my work to GitHub regularly.
 
 ## JavaScript features {.smaller}
 
-- A countdown to 2027 that updates every second
-- 31 Italian New Year's facts, with a different fact each day
-- Seven colours that change the website's gold accent colour daily
+- A countdown to 2027 that updates every second.
+- 31 Italian New Year's facts, with a different fact each day.
+- Seven colours that change the website's gold accent colour daily.
 
 ## Long-term plans {.smaller}
 
@@ -44,10 +44,11 @@ International students living in Milan, especially those who are new to Italy an
 
 ## Lessons learnt {.smaller}
 
-- My first design looked crowded, so I changed the layout, spacing and colours to make the sections clearer
-- Some elements did not look right on smaller screens, so I adjusted the font sizes and layout
-- I learned how to organise a website into five pages and connect them with navigation links
-- I learned how to use GitHub to save my progress, track changes and publish my website
+- My first design looked crowded, so I changed the layout, spacing and colours to make the sections clearer.
+- Some elements did not look right on smaller screens, so I adjusted the font sizes and layout.
+- I had a problem with image file names because some ended in .jpg.jpg, so the images did not appear. I fixed it by correcting the filenames and checking the image paths.
+- I learned how to organise a website into five pages and connect them with navigation links.
+- I learned how to use GitHub to save my progress, track changes and publish my website.
 
 ## AI use {.smaller}
 
