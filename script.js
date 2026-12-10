@@ -29,39 +29,41 @@ setInterval(countdown, 1000);
 
 // 2. DAILY FACT (fact number = day of the month)
 
+
 const facts = [
   "Capodanno means New Year's Day in Italian.",
-  "Panettone, the famous Christmas cake, comes from Milan.",
+  "Panettone, the famous Christmas cake, originated in Milan.",
   "Pandoro comes from Verona and is panettone's famous rival.",
-  "Tombola is an Italian version of bingo, played with family at Christmas.",
+  "Tombola is a traditional Italian number game, similar to bingo, often played at Christmas.",
   "Presepi, or nativity scenes, appear in churches, shops and homes.",
   "Torrone, a sweet nougat, is a popular Italian Christmas treat.",
-  "On 7 December Milan celebrates Sant'Ambrogio, its patron saint, and La Scala opens its season.",
-  "8 December is a public holiday in Italy, and many families put up their Christmas tree around then.",
-  "In the Galleria Vittorio Emanuele II, people spin on the bull mosaic for luck.",
-  "Milan's Oh Bej! Oh Bej! Christmas market starts around Sant'Ambrogio.",
+  "On 7 December Milan celebrates Sant'Ambrogio, its patron saint, and La Scala traditionally opens its season.",
+  "8 December is a public holiday in Italy, and many families put up their Christmas tree around this date.",
+  "In the Galleria Vittorio Emanuele II, people spin on the bull mosaic for good luck.",
+  "Milan's Oh Bej! Oh Bej! Christmas market takes place around Sant'Ambrogio.",
   "Auguri! means best wishes in Italian.",
   "Mezzanotte means midnight in Italian.",
   "On 13 December, Santa Lucia brings gifts to children in parts of northern Italy.",
   "Many Italian cities hold concerts in their main squares on New Year's Eve.",
-  "Buoni propositi is the Italian expression for New Year's resolutions.",
-  "At midnight, many Italians toast with spumante, Italian sparkling wine.",
-  "Lombardy, Milan's region, makes the sparkling wine Franciacorta.",
-  "Cotechino and zampone are pork specialities served with lentils.",
+  "Pomegranates are considered symbols of wealth, good luck and fertility in Italian New Year's traditions.",
+  "Cotechino is a traditional pork sausage from northern Italy, especially associated with Modena. It is often eaten with lentils on New Year's Eve.",
+  "In Naples and parts of southern Italy, people eat 12 grapes at midnight, one for each month of the coming year. This tradition comes from Spain.",
+  "In ancient Rome, people exchanged gifts of coins and money during the New Year period, hoping for wealth and prosperity.",
   "The Italian countdown: dieci, nove, otto, sette, sei, cinque, quattro, tre, due, uno!",
-  "Italians eat lentils at midnight because they look like little coins.",
-  "Wearing red underwear on New Year's Eve is a popular good-luck tradition.",
-  "The festive season ends on 6 January with the Befana, a kind witch with sweets.",
-  "Some Italians attend midnight Mass, the Messa di mezzanotte.",
-  "Christmas Eve is called la Vigilia, and many families eat fish.",
+  "Italians eat lentils at midnight because they look like little coins and symbolise wealth.",
+  "Some Italians wear red underwear on New Year's Eve because red is believed to bring good luck.",
+  "The festive season ends on 6 January with the Befana, a kind witch who brings sweets to children.",
+  "Some Italians attend midnight Mass, called Messa di mezzanotte.",
+  "Christmas Eve is called la Vigilia, and many Italian families traditionally eat fish.",
   "Buon Natale! means Merry Christmas.",
   "Santo Stefano, 26 December, is a public holiday in Italy.",
   "Buon anno! means Happy New Year in Italian.",
-  "Fireworks are called botti, and many cities limit them for safety.",
-  "1 January is a public holiday, so most shops are closed.",
+  "In Italian, botti means firecrackers or loud bangs, while fireworks are called fuochi d'artificio.",
+  "1 January is a public holiday in Italy, so many shops are closed.",
   "The big dinner on 31 December is called the cenone di San Silvestro.",
-  "31 December is la notte di San Silvestro, named after Pope Sylvester I."
+  "31 December is called la notte di San Silvestro, named after Pope Sylvester I."
 ];
+
 
 const today = new Date().getDate();
 document.getElementById("daily-fact").textContent = facts[today - 1];

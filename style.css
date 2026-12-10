@@ -21,8 +21,10 @@ body {
   color: var(--navy);
   line-height: 1.6;
 }
-  
-h1, h2, h3 {
+
+h1,
+h2,
+h3 {
   font-family: "Playfair Display", Georgia, serif;
 }
 
@@ -426,6 +428,7 @@ footer p {
   margin-top: 8px;
   font-size: 14px;
 }
+
 .social a {
   color: var(--gold);
 }
