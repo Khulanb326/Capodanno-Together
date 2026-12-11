@@ -62,7 +62,7 @@ Playfair Display and Lato, from Google Fonts (Open Font Licence).
 - **Daily facts:** suggested ideas for 31 facts. I checked them and rewrote them.
 - **Presentation and README:** suggested their structure; I prepared and edited the final content.
 - **My own work:** I developed the website concept, planned its structure and created all five pages. I worked on the page content, chose and organised the images, made the visual design decisions and brought the different elements together. I also tested the website, identified issues and made changes to improve its appearance and functionality. I used Claude as a supporting tool throughout the development process and reviewed and adapted its suggestions to meet my project's needs.
-  
+- 
 ## Lessons learnt
 
 - I had a problem with image filenames ending in `.jpg.jpg`, which prevented some images from appearing. I fixed the filenames and checked the image paths.
