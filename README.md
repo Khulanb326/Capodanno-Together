@@ -72,6 +72,7 @@ Playfair Display and Lato, from Google Fonts (Open Font Licence).
 - Some elements did not look right on smaller screens, so I adjusted the font sizes and layout.
 - I learned how to organise a website into five pages and connect them using navigation links.
 - I gained some experience using GitHub to save my progress and publish my website.
+- I learned how to use the W3C HTML Validator. I found an error because an h3 heading came after an h1 heading. I corrected it by changing h3 to h2.
 
 ## Licence
 MIT
