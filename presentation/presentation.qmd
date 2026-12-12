@@ -52,9 +52,10 @@ International students living in Milan, especially those who are new to Italy an
 
 ## AI use {.smaller}
 
-- **Tool:** Claude (AI assistant).
-- **HTML and CSS:** Helped me understand Flexbox, CSS variables and responsive design.
-- **JavaScript:** Helped me develop the countdown, daily fact and daily colour-changing features.
-- **Content:** Suggested 31 ideas for daily Italian New Year's facts. I checked them and rewrote.
-- **Problem-solving:** Helped me identify and fix mistakes in my HTML, CSS and JavaScript.
-- **My contribution:** I made the final design decisions, chose the photos, edited the content and tested the website.
+**Tool:** Claude (Anthropic AI assistant).
+
+- **HTML and CSS:** Helped me understand page structure, Flexbox, Grid and responsive design.
+- **JavaScript:** Helped develop the countdown, daily facts and colour-changing features.
+- **Content:** Suggested 31 Italian New Year's fact ideas, which I checked and rewrote.
+- **Problem-solving:** Helped me identify and fix coding mistakes.
+- **My contribution:** I created all five pages, chose the images, edited the content, made the design decisions and tested the website.
